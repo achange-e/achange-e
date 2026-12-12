@@ -9,6 +9,7 @@
 [![KOTO Showcase](https://img.shields.io/badge/KOTO_4.1.0-Showcase_Live-C84B31?style=for-the-badge)](https://achange-e.github.io/koto/)
 [![KOTO Web App](https://img.shields.io/badge/KOTO_App-Online_Study-2E5A88?style=for-the-badge)](https://achange-e.github.io/koto/app/)
 [![KeigoLab](https://img.shields.io/badge/KeigoLab-Email_Checker-1F2937?style=for-the-badge)](https://achange-e.github.io/keigolab/)
+[![PitchLab](https://img.shields.io/badge/PitchLab-F0_Pitch_DSP-3A6B5C?style=for-the-badge)](https://achange-e.github.io/pitchlab/)
 [![PDF ja](https://img.shields.io/badge/Portfolio_PDF-日本語_A4-6B4E3D?style=for-the-badge)](https://achange-e.github.io/koto/KOTO-4.1.0-ja.pdf)
 
 </div>
@@ -29,7 +30,7 @@
 |---|---|---|
 | **[KOTO 4.1.0](https://github.com/achange-e/koto)**<br><sub>こと · 和紙書房</sub> | **日语学习系统 & N=1 研究型设计**<br>7,295 级分全量汉字释义（100% 交叉复核）、防剧透 `mean_kana` 训练、1,599 条离线日语音频、三档语速与播音跟读对比（Shadowing）、N5/N4 全真模考、30 篇分级阅读（含 N3 留学对话）及学习遥测导出。 | [三语展示页](https://achange-e.github.io/koto/) · [在线书房](https://achange-e.github.io/koto/app/) · [日本語 A4 PDF](https://achange-e.github.io/koto/KOTO-4.1.0-ja.pdf) |
 | **[KeigoLab](https://github.com/achange-e/keigolab)**<br><sub>留学・就活 敬語メールチェッカー</sub> | **日本留学/就活敬语邮件体检器**<br>纯静态 57 条离线敬语与商务邮件规则引擎（二重敬语、尊谦错位、`〜させていただく` 滥用、バイト敬語、结构检查）、4 档收件人身份、12 组三档礼貌度对照、10 套实战模板填空与可选 BYOK AI 润色。 | [在线体验](https://achange-e.github.io/keigolab/) · [源码与文档](https://github.com/achange-e/keigolab) |
-| **PitchLab** *(Building...)*<br><sub>日本語ピッチアクセント F0 可視化</sub> | **日语高低音调（F0 基频）实时可视化训练器**<br>浏览器原生 Web Audio YIN 基频检测、东京音调最小对立词对（橋/箸/端 等）实时音高曲线叠绘、下降核诊断与声学报告导出。 | *Coming shortly on GitHub Pages* |
+| **[PitchLab](https://github.com/achange-e/pitchlab)**<br><sub>日本語ピッチアクセント F0 可視化</sub> | **日语高低音调（F0 基频）实时可视化训练器**<br>纯浏览器 Web Audio YIN 算法（48kHz 最大误差 0.00352%）、48 词条与 13 组东京音调最小对立词（含助词「が」辨别尾高/平板）、实时 F0 曲线叠绘、无麦合成 DSP 演示与 JSON/CSV 声学报告导出。 | [在线体验](https://achange-e.github.io/pitchlab/) · [源码与文档](https://github.com/achange-e/pitchlab) |
 
 ---
 
